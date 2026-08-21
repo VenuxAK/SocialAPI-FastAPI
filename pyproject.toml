@@ -9,6 +9,7 @@ dependencies = [
     "fastapi>=0.141.1",
     "imagekitio>=5.9.0",
     "pydantic>=2.13.4",
+    "python-multipart>=0.0.32",
     "sqlalchemy>=2.0.52",
     "uvicorn[standard]>=0.52.4",
 ]
